@@ -1,5 +1,3 @@
-# Hi there, I'm Muhammad Rizki Ramadhan.
-
 **Full-stack Engineer** · Node.js · React/Next.js · TypeScript
 
 I'm a full-stack engineer with 3 years of experience building and deploying web applications end-to-end, from UI/UX design and development to CI/CD and Linux server deployment. With 5+ years in graphic design as well, I care about how a product works under the hood and how it looks and feels to the people using it.
