@@ -1,4 +1,4 @@
-# Hi there, I'm Muhammad Rizki Ramadhan 👋
+# Hi there, I'm Muhammad Rizki Ramadhan.
 
 **Full-stack Engineer** · Node.js · React/Next.js · TypeScript
 
@@ -58,8 +58,8 @@ I'm a full-stack engineer with 3 years of experience building and deploying web 
 
 ## 💼 Experience
 
-- **Full-stack Web Developer** @ DCK Media & Business Consulting (Sep 2025 – Present)
-- **Full-stack Web Developer & DevOps** @ PT. Sinar Mulia Makmur / Newton Technology (Apr 2025 – Apr 2026)
+- **Full-stack Developer** @ DCK Media & Business Consulting (Sep 2025 – Present)
+- **Full-stack Developer & DevOps** @ PT. Sinar Mulia Makmur / Newton Technology (Apr 2025 – Apr 2026)
 - **Graphic Designer (Freelance)** @ Qurious Media Singapore (Apr 2025 – Sep 2025)
 - **Web Developer (Frontend)** @ PT. Deltaloka Konsultasi Indonesia (Mar 2024 – Jan 2025)
 
