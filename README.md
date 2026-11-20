@@ -50,7 +50,7 @@ I'm a full-stack engineer with 3 years of experience building and deploying web 
 - **Low Sugar Lab**: corporate and e-commerce platform with a modular monolith backend, Google OAuth (Better Auth), role-based JWT access, Redis caching, an AI chat assistant (DeepSeek API), Vitest tests, and CI/CD.
 - **SCSME Platform**: multilingual membership and monetization platform with 16 backend modules, application-to-payment automation, event ticketing with QR check-in, member advertising, and an admin revenue dashboard.
 - **Empire Cuisine**: restaurant website from UI/UX design to production, with full SEO/AEO optimization.
-- **Client frontends**: marketplace, e-commerce, ERP insurance dashboards, and client portals using Next.js, TanStack Query, and Zustand.
+- **Client frontends**: E-commerce, ERP insurance dashboards, and client portals using Next.js, TanStack Query, and Zustand.
 
 ---
 
