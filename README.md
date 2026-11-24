@@ -48,7 +48,7 @@ I'm a full-stack engineer with 4 years of experience building and deploying web 
 
 - **Printer Monitoring System**: real-time monitoring for 50+ rental customers across multiple locations, with a Node.js/Express API, a Windows agent (Electron + PowerShell) using SNMP polling, license-key auto-registration, and a live dashboard (Next.js + WebSocket).
 - **Low Sugar Lab**: corporate and e-commerce platform with a modular monolith backend, Google OAuth (Better Auth), role-based JWT access, Redis caching, an AI chat assistant (DeepSeek API), Vitest tests, and CI/CD.
-- **SCSME Platform**: multilingual membership and monetization platform with 16 backend modules, application-to-payment automation, event ticketing with QR check-in, member advertising, and an admin revenue dashboard.
+- **SCSME Platform**: multilingual membership and monetization platform with 26 backend modules, application-to-payment automation, event ticketing with QR check-in, member advertising, and an admin revenue dashboard.
 - **Empire Cuisine**: restaurant website from UI/UX design to production, with full SEO/AEO optimization.
 - **Client frontends**: E-commerce, ERP insurance dashboards, and client portals using Next.js, TanStack Query, and Zustand.
 
